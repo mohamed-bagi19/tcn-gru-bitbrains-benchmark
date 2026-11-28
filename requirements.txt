@@ -1,0 +1,7 @@
+tensorflow==2.18.*
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+openpyxl

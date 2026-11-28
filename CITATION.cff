@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Code for: Maximizing Green IoT Sustainability: A Hybrid TCN-GRU Model for Energy-Aware Dynamic Workload Management in Edge-Cloud Architectures"
+message: "If you use this code, please cite the associated paper."
+authors:
+  - family-names: Bagi
+    given-names: Mohamed Ashraf
+  - family-names: El Zoghby
+    given-names: Adel
+  - family-names: Essameldin
+    given-names: Reem
+# license: add the license you chose
+# doi: add the Zenodo DOI after the first release
